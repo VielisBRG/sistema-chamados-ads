@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Central de Suporte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Central de Suporte</h1>
+
+    <div class="card">
+      <input type="text" id="titulo" placeholder="Título do problema">
+
+      <select id="tipo">
+        <option value="">Tipo do chamado</option>
+        <option>Suporte Técnico</option>
+        <option>Sistema</option>
+        <option>Infraestrutura</option>
+      </select>
+
+      <select id="prioridade">
+        <option value="">Prioridade</option>
+        <option>Baixa</option>
+        <option>Média</option>
+        <option>Alta</option>
+      </select>
+
+      <textarea id="descricao" placeholder="Descrição do problema"></textarea>
+
+      <button onclick="abrirChamado()">Enviar chamado</button>
+    </div>
+
+    <h2>Chamados Abertos</h2>
+    <ul id="listaAbertos" class="lista"></ul>
+
+    <h2>Chamados Resolvidos</h2>
+    <ul id="listaResolvidos" class="lista"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

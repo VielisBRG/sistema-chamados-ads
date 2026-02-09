@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+}
+
+h1, h2 {
+  color: #fff;
+  text-align: center;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5563d6;
+}
+
+.lista {
+  background: #fff;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  list-style: none;
+}
+
+.lista li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.lista li:last-child {
+  border-bottom: none;
+}
+.chamado {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.alta {
+  border-left: 6px solid #e74c3c;
+}
+
+.media {
+  border-left: 6px solid #f1c40f;
+}
+
+.baixa {
+  border-left: 6px solid #2ecc71;
+}
+
+.resolver {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.resolver:hover {
+  background: #27ae60;
+}
+
+.resolvido {
+  opacity: 0.6;
+}
+
